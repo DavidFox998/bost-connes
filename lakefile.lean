@@ -12,8 +12,9 @@ require mathlib from git
 
 -- Closes M1-M3 + M4-M5 barriers
 require arakelov from git
-  "https://github.com/DavidFox998/arakelov-positivity-rh-core.git" @ "main"
--- TODO after this GREEN: pin to commit hash of B133, e.g. @ "a1b2c3..."
+  "https://github.com/DavidFox998/arakelov-positivity-rh-core.git" @ "d45fc3806d488748b211b2214e7ccbba634d186e"
+-- Pinned 2026-11-29 (harness fix): was @ "main"; pinned to the commit main
+-- resolved to in the Step 0 sweep (d45fc38).
 
 package bost_connes where
   leanOptions := #[⟨`autoImplicit, false⟩]
