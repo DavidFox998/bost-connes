@@ -128,3 +128,14 @@ grep -rn sorry . --include='*.lean' | grep -v 'FinalAxioms\|Unconditional' # →
 
 David J. Fox · Independent researcher · Aberdeen, WA
 ORCID: [0009-0008-1290-6105](https://orcid.org/0009-0008-1290-6105) · Opera Numerorum — 2026
+
+
+## C_S4 Kernel — verification record
+
+`C_S4_Kernel.lean` — the C_S4 kernel from the Gate2 Step 2b file, kernel-verified standalone under Lean/Mathlib v4.12.0: build EXIT 0; census 0 native_decide / 0 sorry / 0 axiom declarations; C_S4_pos, C_S4_gt_two_sqrt_13, step2b_complete and hasse_bound_143a1 all trio-only [propext, Classical.choice, Quot.sound]. File SHA-256: `5686ca5594ec9847e3f621f4f4fc804ed0734f59f0f5e5bd805b5bcbe1de5cc1`.
+
+Scope notes:
+
+“hasse_bound is verified as a proof about the file’s own a143 table — the fence holds, it is still not citable as a fact about curve 143a1.”
+
+“The file’s KMS shell remains placeholder by its own confession; what is verified is the C_S4 kernel, exactly as scoped.”
